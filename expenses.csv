@@ -1,0 +1,37 @@
+Date,Category,Amount,Payment_Method,Note
+2025-09-01,Food,350,Cash,Lunch at college
+2025-09-01,Transport,80,eSewa,Bus fare
+2025-09-02,Shopping,1200,Card,Shoes
+2025-09-02,Food,450,Cash,Dinner with friends
+2025-09-03,Bills,2000,Bank,Electricity bill
+2025-09-03,Entertainment,500,eSewa,Movie ticket
+2025-09-04,Groceries,950,Cash,Vegetables and fruits
+2025-09-04,Transport,100,eSewa,Taxi fare
+2025-09-05,Food,250,Cash,Snacks and tea
+2025-09-05,Education,1500,Bank,Online course
+2025-09-06,Health,600,Card,Pharmacy
+2025-09-06,Food,400,Cash,Lunch
+2025-09-07,Transport,120,eSewa,Bus fare
+2025-09-07,Shopping,700,Card,T-shirt
+2025-09-08,Food,300,Cash,College canteen
+2025-09-08,Bills,800,Bank,Internet bill
+2025-09-09,Entertainment,400,eSewa,Music subscription
+2025-09-09,Groceries,1100,Cash,Weekly groceries
+2025-09-10,Food,380,Cash,Lunch
+2025-09-10,Transport,90,eSewa,Bus fare
+2025-09-11,Health,500,Card,Checkup
+2025-09-11,Food,450,Cash,Dinner
+2025-09-12,Shopping,2000,Card,Winter jacket
+2025-09-12,Transport,70,eSewa,Bus fare
+2025-09-13,Bills,1000,Bank,Water bill
+2025-09-13,Food,250,Cash,Breakfast
+2025-09-14,Education,2000,Bank,Course materials
+2025-09-14,Groceries,950,Cash,Monthly items
+2025-09-15,Food,320,Cash,Lunch
+2025-09-15,Entertainment,600,eSewa,Concert ticket
+2025-09-16,Transport,100,eSewa,Bus fare
+2025-09-16,Food,500,Cash,Dinner
+2025-09-17,Shopping,800,Card,Accessories
+2025-09-17,Bills,2500,Bank,House rent
+2025-09-18,Health,400,Card,Medicines
+2025-09-18,Food,350,Cash,Lunch
